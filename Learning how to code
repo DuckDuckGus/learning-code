@@ -1,0 +1,16 @@
+# Introduction
+## Today is  <b> May 6, 2026 </b>. I am halfway through a video on the basics of APIs (https://www.youtube.com/watch?v=WXsD0ZgxjRw&t=529s). Up until this point, I have learned the following skills:
+- SQL (Only until window functions, still have lots to learn)
+- Basic Python (A bit of Pandas)
+- Zapier (No code API integration)
+- Basics of APIs
+
+## Because I've mostly learned through practice, I feel that there are still a lot of knowledge gaps I have to tackle in order to be a proficient legal tech specialist.
+
+## That's the goal, learn as much as I can about Automation and programming that I get to call myself a true legal technology specialist. I'm already quite proficient at legal management, thanks to my experience at LJD Law. I just feel like the natural next step to take is to learn how to make my work in legal management easier, hence my interest in learning automation.
+
+## May 6, 2026: What I learned about APIs
+-- Most APIs used today are web-based
+-- REST APIs are probably the most used. Their key feature is that they are stateless, which means nothing is being processed between requests. Each client has their own API calling rules, and each coding language has its own way to call APIs.
+-- Tools to make APIs easy to use: Postman, RestFox
+
