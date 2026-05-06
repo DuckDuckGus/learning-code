@@ -1,16 +1,36 @@
-# Introduction
-## Today is  <b> May 6, 2026 </b>. I am halfway through a video on the basics of APIs (https://www.youtube.com/watch?v=WXsD0ZgxjRw&t=529s). Up until this point, I have learned the following skills:
-- SQL (Only until window functions, still have lots to learn)
-- Basic Python (A bit of Pandas)
-- Zapier (No code API integration)
-- Basics of APIs
+# Legal Tech Specialist Log: Learning to Code
 
-## Because I've mostly learned through practice, I feel that there are still a lot of knowledge gaps I have to tackle in order to be a proficient legal tech specialist.
+## **Status Update: May 6, 2026**
 
-## That's the goal, learn as much as I can about Automation and programming that I get to call myself a true legal technology specialist. I'm already quite proficient at legal management, thanks to my experience at LJD Law. I just feel like the natural next step to take is to learn how to make my work in legal management easier, hence my interest in learning automation.
+Today marks a pivot point. I am currently halfway through a deep dive into the basics of **APIs** ([Video Resource](https://www.youtube.com/watch?v=WXsD0ZgxjRw&t=529s)). I’m connecting my "learning by doing" practice with formal technical theory.
 
-## May 6, 2026: What I learned about APIs
--- Most APIs used today are web-based
--- REST APIs are probably the most used. Their key feature is that they are stateless, which means nothing is being processed between requests. Each client has their own API calling rules, and each coding language has its own way to call APIs.
--- Tools to make APIs easy to use: Postman, RestFox
+### **Current Skillset & Toolkit**
+* **Legal Management:** Expert proficiency (Experience: **LJD Law**).
+* **Business Diplomacy:** Master's degree background.
+* **SQL:** Only until window functions; still have lots to learn.
+* **Basic Python:** A bit of **Pandas** for data handling.
+* **Zapier:** No-code API integration.
+* **Basics of APIs:** Understanding how systems communicate.
+* **Languages:** Native English, C1 Spanish, C1 French.
 
+## **The Goal**
+
+The mission is to learn as much as I can about **Automation** and **Programming** until I can call myself a true **Legal Technology Specialist**. 
+
+I’m already quite proficient at legal management thanks to my time at **LJD Law**. I feel like the natural next step is to learn how to make my work easier. I want to bridge the gap between managing legal processes and building the systems that automate them.
+
+---
+
+## **May 6, 2026: What I Learned About APIs**
+
+### **The Architecture**
+* **Web-Based Focus:** Most APIs used in the industry today are web-based.
+* **REST APIs:** These are the most widely used standard.
+    * **Statelessness:** Their key feature is being stateless, meaning nothing is being processed or "remembered" between requests.
+* **Technical Implementation:** Each client has their own API calling rules, and each coding language has its own way to call them.
+
+### **Essential Tooling**
+* **Postman:** To make APIs easy to test and use.
+* **RestFox:** A solid alternative for managing API requests.
+
+---
